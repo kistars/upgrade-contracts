@@ -1,0 +1,21 @@
+{
+  "name": "hardhat-project",
+  "scripts": {
+    "test": "hardhat test",
+    "test:quiet": "hardhat test --quiet",
+    "test:minimal": "hardhat test --reporter minimal",
+    "verify": "hardhat run scripts/verify.js --network sepolia",
+    "verify:proxy": "hardhat run scripts/verify-proxy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@nomicfoundation/hardhat-verify": "^2.1.1",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "hardhat": "^2.26.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
